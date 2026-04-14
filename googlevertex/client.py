@@ -1,13 +1,12 @@
-#https://us-central1-aiplatform.googleapis.com/v1/projects/arcane-grin-491507-v2/locations/us-central1/reasoningEngines/2033622072118214656:query
 
 
 import asyncio
 from vertexai import agent_engines
 import vertexai
 
-PROJECT_ID ="arcane-grin-491507-v2"
+PROJECT_ID ="arcane-grin-47-v2"
 LOCATION = "us-central1"
-RESOURCE_ID =2033622072118214656
+RESOURCE_ID =20336218214656
 
 
 AGENT_RESOURCE_NAME = f"projects/{PROJECT_ID}/locations/{LOCATION}/reasoningEngines/{RESOURCE_ID}"
